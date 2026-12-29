@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-label="恶魔城：月下夜想曲 PC 与 Android ARM64 简体中文化技术架构总览">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1117"/>
+      <stop offset="55%" stop-color="#101A26"/>
+      <stop offset="100%" stop-color="#141322"/>
+    </linearGradient>
+    <linearGradient id="moonGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.58"/>
+    </linearGradient>
+    <linearGradient id="card1Grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#132234"/>
+      <stop offset="100%" stop-color="#0E1722"/>
+    </linearGradient>
+    <linearGradient id="card2Grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1D1C31"/>
+      <stop offset="100%" stop-color="#121420"/>
+    </linearGradient>
+    <linearGradient id="card3Grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#102826"/>
+      <stop offset="100%" stop-color="#0C191A"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Rounded Canvas -->
+  <rect x="8" y="8" width="1184" height="664" rx="20" fill="url(#bg)" stroke="#24384B" stroke-width="2"/>
+  <rect x="8" y="8" width="1184" height="5" rx="2.5" fill="url(#accentBar)" opacity="0.85"/>
+
+  <!-- Subtle Geometric Moon & Gothic Castle Silhouette (Top Right) -->
+  <g transform="translate(970, 26)" opacity="0.9">
+    <circle cx="145" cy="58" r="44" fill="url(#moonGrad)"/>
+    <circle cx="163" cy="48" r="36" fill="#111926"/>
+    <!-- Abstract castle spires -->
+    <polygon points="10,118 10,82 18,82 18,62 24,48 30,62 30,82 40,82 40,94 56,94 56,56 64,34 72,56 72,88 86,88 86,70 94,54 102,70 102,92 116,92 116,74 124,64 132,74 132,118" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <rect x="61" y="64" width="6" height="10" rx="2" fill="#FDE68A" opacity="0.65"/>
+    <rect x="21" y="92" width="5" height="8" rx="1.5" fill="#38BDF8" opacity="0.45"/>
+    <rect x="91" y="80" width="5" height="8" rx="1.5" fill="#2DD4BF" opacity="0.45"/>
+    <rect x="121" y="84" width="5" height="8" rx="1.5" fill="#A78BFA" opacity="0.45"/>
+  </g>
+
+  <!-- Header Zone -->
+  <g font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Segoe UI, system-ui, sans-serif">
+    <!-- Top Pill -->
+    <rect x="44" y="34" width="214" height="28" rx="14" fill="#0F2742" stroke="#38BDF8" stroke-width="1.2"/>
+    <circle cx="62" cy="48" r="4.5" fill="#38BDF8"/>
+    <text x="74" y="53" font-size="12.5" font-weight="600" fill="#BAE6FD" font-family="Cascadia Code, JetBrains Mono, Consolas, ui-monospace, monospace">PS1 Recomp · .NET 10</text>
+
+    <!-- Main Title -->
+    <text x="44" y="96" font-size="30" font-weight="700" fill="#F1F5F9">《恶魔城：月下夜想曲》PC &amp; Android 简中化技术架构</text>
+    <text x="44" y="128" font-size="14.5" fill="#94A3B8">SymphonyRecomp 终版纯文本源码补丁 · 2 份 Unified Diff · 5 个 Python 工具 · 3 个构建脚本 · 零游戏资源</text>
+  </g>
+
+  <!-- Divider -->
+  <line x1="44" y1="150" x2="1156" y2="150" stroke="#24384B" stroke-width="1.2"/>
+
+  <!-- Middle 3-Column Feature Cards -->
+  <!-- Card 1: Simplified Chinese Rendering Engine -->
+  <g transform="translate(44, 174)">
+    <rect x="0" y="0" width="352" height="310" rx="14" fill="url(#card1Grad)" stroke="#24486A" stroke-width="1.5"/>
+    <rect x="20" y="18" width="4" height="24" rx="2" fill="#38BDF8"/>
+    <text x="34" y="36" font-size="18.5" font-weight="700" fill="#E0F2FE" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Segoe UI, sans-serif">简体中文渲染引擎</text>
+    <rect x="262" y="18" width="70" height="24" rx="12" fill="#0C2D48" stroke="#38BDF8" stroke-width="1"/>
+    <text x="297" y="34" font-size="11.5" font-weight="600" fill="#7DD3FC" text-anchor="middle" font-family="Cascadia Code, Consolas, monospace">zh-CN</text>
+
+    <g font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Segoe UI, sans-serif" font-size="13.5" fill="#CBD5E1">
+      <circle cx="26" cy="74" r="3.5" fill="#38BDF8"/>
+      <text x="40" y="79"><tspan fill="#F8FAFC" font-weight="600">4 类编码全覆盖：</tspan>3,165 条 ID + 21 过场脚本</text>
+
+      <circle cx="26" cy="110" r="3.5" fill="#38BDF8"/>
+      <text x="40" y="115"><tspan fill="#F8FAFC" font-weight="600">bios-fallback 无限字库：</tspan>Hook Krom2RawAdd</text>
+
+      <circle cx="26" cy="146" r="3.5" fill="#38BDF8"/>
+      <text x="40" y="151"><tspan fill="#F8FAFC" font-weight="600">glyph-8 双字节：</tspan>0xE8..0xFD 突破 255 格</text>
+
+      <circle cx="26" cy="182" r="3.5" fill="#38BDF8"/>
+      <text x="40" y="187"><tspan fill="#F8FAFC" font-weight="600">VRAM 缓存自愈：</tspan>TPage 0x1C · 100 槽 LRU</text>
+
+      <circle cx="26" cy="218" r="3.5" fill="#38BDF8"/>
+      <text x="40" y="223"><tspan fill="#F8FAFC" font-weight="600">CLUT 索引修正：</tspan>sel 场景前景索引 6 防隐形</text>
+
+      <circle cx="26" cy="254" r="3.5" fill="#38BDF8"/>
+      <text x="40" y="259"><tspan fill="#F8FAFC" font-weight="600">全场景 Hook：</tspan>17 角色名 + 54 地图角标</text>
+    </g>
+
+    <rect x="20" y="274" width="312" height="22" rx="6" fill="#0B1520" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="176" y="289" font-size="10.8" fill="#7DD3FC" text-anchor="middle" font-family="Cascadia Code, Consolas, monospace">GuardWord · CornerTextMarks · func_us_801B1064</text>
+  </g>
+
+  <!-- Card 2: PC Portable & Randomizer -->
+  <g transform="translate(424, 174)">
+    <rect x="0" y="0" width="352" height="310" rx="14" fill="url(#card2Grad)" stroke="#3F3B6E" stroke-width="1.5"/>
+    <rect x="20" y="18" width="4" height="24" rx="2" fill="#A78BFA"/>
+    <text x="34" y="36" font-size="18.5" font-weight="700" fill="#EDE9FE" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Segoe UI, sans-serif">PC 便携与随机模式</text>
+    <rect x="256" y="18" width="76" height="24" rx="12" fill="#231D40" stroke="#A78BFA" stroke-width="1"/>
+    <text x="294" y="34" font-size="11.5" font-weight="600" fill="#C4B5FD" text-anchor="middle" font-family="Cascadia Code, Consolas, monospace">win-x64</text>
+
+    <g font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Segoe UI, sans-serif" font-size="13.5" fill="#CBD5E1">
+      <circle cx="26" cy="74" r="3.5" fill="#A78BFA"/>
+      <text x="40" y="79"><tspan fill="#F8FAFC" font-weight="600">启动器分离架构：</tspan>sotn.exe + app/ 独立目录</text>
+
+      <circle cx="26" cy="110" r="3.5" fill="#A78BFA"/>
+      <text x="40" y="115"><tspan fill="#F8FAFC" font-weight="600">避坑单文件闪退：</tspan>解决 glfw3.dll 无法解析</text>
+
+      <circle cx="26" cy="146" r="3.5" fill="#A78BFA"/>
+      <text x="40" y="151"><tspan fill="#F8FAFC" font-weight="600">绿色相对路径：</tspan>存档/配置/着色器收归 user/</text>
+
+      <circle cx="26" cy="182" r="3.5" fill="#A78BFA"/>
+      <text x="40" y="187"><tspan fill="#F8FAFC" font-weight="600">外壳 UI 汉化：</tspan>Big Picture 简中与顶栏防遮挡</text>
+
+      <circle cx="26" cy="218" r="3.5" fill="#A78BFA"/>
+      <text x="40" y="223"><tspan fill="#F8FAFC" font-weight="600">重编译器修复：</tspan>Variant 分支补齐 PostHook</text>
+
+      <circle cx="26" cy="254" r="3.5" fill="#A78BFA"/>
+      <text x="40" y="259"><tspan fill="#F8FAFC" font-weight="600">随机模式增强：</tspan>自动启用 + 汉化标题兼容</text>
+    </g>
+
+    <rect x="20" y="274" width="312" height="22" rx="6" fill="#131022" stroke="#3F3B6E" stroke-width="1"/>
+    <text x="176" y="289" font-size="10.8" fill="#C4B5FD" text-anchor="middle" font-family="Cascadia Code, Consolas, monospace">IsVanillaSelTitle · TextPatches.IsPatched</text>
+  </g>
+
+  <!-- Card 3: Android ARM64 Native Port -->
+  <g transform="translate(804, 174)">
+    <rect x="0" y="0" width="352" height="310" rx="14" fill="url(#card3Grad)" stroke="#1E5552" stroke-width="1.5"/>
+    <rect x="20" y="18" width="4" height="24" rx="2" fill="#2DD4BF"/>
+    <text x="34" y="36" font-size="18.5" font-weight="700" fill="#CCFBF1" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Segoe UI, sans-serif">Android ARM64 移植</text>
+    <rect x="260" y="18" width="72" height="24" rx="12" fill="#0D2F2E" stroke="#2DD4BF" stroke-width="1"/>
+    <text x="296" y="34" font-size="11.5" font-weight="600" fill="#5EEAD4" text-anchor="middle" font-family="Cascadia Code, Consolas, monospace">GLES 3.0</text>
+
+    <g font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Segoe UI, sans-serif" font-size="13.5" fill="#CBD5E1">
+      <circle cx="26" cy="74" r="3.5" fill="#2DD4BF"/>
+      <text x="40" y="79"><tspan fill="#F8FAFC" font-weight="600">Adreno 黑屏修复：</tspan>FBO 重绑 / ClampToEdge</text>
+
+      <circle cx="26" cy="110" r="3.5" fill="#2DD4BF"/>
+      <text x="40" y="115"><tspan fill="#F8FAFC" font-weight="600">贴图与混合：</tspan>Rgb5A1 + uGlesBlend 四模式</text>
+
+      <circle cx="26" cy="146" r="3.5" fill="#2DD4BF"/>
+      <text x="40" y="151"><tspan fill="#F8FAFC" font-weight="600">JNI 闪退根治：</tspan>禁用 MarshalMethods 保留注册</text>
+
+      <circle cx="26" cy="182" r="3.5" fill="#2DD4BF"/>
+      <text x="40" y="187"><tspan fill="#F8FAFC" font-weight="600">陀螺仪旋屏：</tspan>550ms 防抖 + 悬浮一键切换</text>
+
+      <circle cx="26" cy="218" r="3.5" fill="#2DD4BF"/>
+      <text x="40" y="223"><tspan fill="#F8FAFC" font-weight="600">操控与菜单：</tspan>独立拖动触屏 + 随机模式 UI</text>
+
+      <circle cx="26" cy="254" r="3.5" fill="#2DD4BF"/>
+      <text x="40" y="259"><tspan fill="#F8FAFC" font-weight="600">快启与音频：</tspan>CHD 0.64s 释放 + 低延迟音频</text>
+    </g>
+
+    <rect x="20" y="274" width="312" height="22" rx="6" fill="#0B1919" stroke="#1E5552" stroke-width="1"/>
+    <text x="176" y="289" font-size="10.8" fill="#5EEAD4" text-anchor="middle" font-family="Cascadia Code, Consolas, monospace">net10.0-android · Snap865 / Android 13 Verified</text>
+  </g>
+
+  <!-- Bottom Pipeline Strip -->
+  <g transform="translate(44, 514)">
+    <rect x="0" y="0" width="1112" height="104" rx="14" fill="#0D1620" stroke="#24384B" stroke-width="1.3"/>
+    <text x="24" y="26" font-size="12.5" font-weight="700" fill="#94A3B8" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Segoe UI, sans-serif">合规纯文本复现流水线（无游戏本体 / 无 ROM / 无字体 / 无预编译二进制）</text>
+
+    <!-- Box 1 -->
+    <rect x="22" y="42" width="244" height="46" rx="9" fill="#132234" stroke="#334E68" stroke-width="1.1"/>
+    <text x="144" y="61" font-size="12.5" font-weight="700" fill="#F1F5F9" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif">1. 上游基线源码</text>
+    <text x="144" y="79" font-size="10.5" fill="#93C5FD" text-anchor="middle" font-family="Cascadia Code, Consolas, monospace">SymphonyRecomp@441a78a</text>
+
+    <!-- Arrow 1 -->
+    <polygon points="274,62 288,62 288,57 300,65 288,73 288,68 274,68" fill="#38BDF8"/>
+
+    <!-- Box 2 -->
+    <rect x="306" y="42" width="244" height="46" rx="9" fill="#1A1D33" stroke="#4338CA" stroke-width="1.1"/>
+    <text x="428" y="61" font-size="12.5" font-weight="700" fill="#F1F5F9" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif">2. 应用纯文本补丁</text>
+    <text x="428" y="79" font-size="10.5" fill="#C4B5FD" text-anchor="middle" font-family="Cascadia Code, Consolas, monospace">git apply (31 + 30 files)</text>
+
+    <!-- Arrow 2 -->
+    <polygon points="558,62 572,62 572,57 584,65 572,73 572,68 558,68" fill="#A78BFA"/>
+
+    <!-- Box 3 -->
+    <rect x="590" y="42" width="244" height="46" rx="9" fill="#16282A" stroke="#0F766E" stroke-width="1.1"/>
+    <text x="712" y="61" font-size="12.5" font-weight="700" fill="#F1F5F9" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif">3. 自备美版盘 &amp; 字体</text>
+    <text x="712" y="79" font-size="10.5" fill="#5EEAD4" text-anchor="middle" font-family="Cascadia Code, Consolas, monospace">SLUS-00067 + 12px/CJK TTF</text>
+
+    <!-- Arrow 3 -->
+    <polygon points="842,62 856,62 856,57 868,65 856,73 856,68 842,68" fill="#2DD4BF"/>
+
+    <!-- Box 4 -->
+    <rect x="874" y="42" width="216" height="46" rx="9" fill="#241E12" stroke="#B45309" stroke-width="1.1"/>
+    <text x="982" y="61" font-size="12.5" font-weight="700" fill="#FEF3C7" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif">4. 构建与离线校验</text>
+    <text x="982" y="79" font-size="10.5" fill="#FCD34D" text-anchor="middle" font-family="Cascadia Code, Consolas, monospace">PC .exe / ARM64 .apk</text>
+  </g>
+
+  <!-- Footer -->
+  <g font-family="Cascadia Code, JetBrains Mono, Consolas, ui-monospace, monospace" font-size="11.5" fill="#64748B">
+    <text x="44" y="648">github.com/metalmouse2022-dev/SOTN-SymphonyRecomp-chn-localization</text>
+    <text x="1156" y="648" text-anchor="end">RecompOne@a210ab9 · MITNC-1.1 · Zero Game Assets</text>
+  </g>
+</svg>
