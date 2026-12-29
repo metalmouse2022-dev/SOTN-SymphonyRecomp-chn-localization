@@ -1,0 +1,51 @@
+# 游戏镜像与 ROM（严禁上传）
+*.bin
+*.cue
+*.iso
+*.chd
+*.img
+*.pbp
+*.ecm
+*.7z
+*.rar
+*.zip
+
+# 编译产物与原生库
+*.apk
+*.aab
+*.exe
+*.dll
+*.so
+*.dylib
+*.pdb
+*.xml.bak
+bin/
+obj/
+dist/
+
+# 第三方字体与字库图集
+*.ttf
+*.otf
+*.ttc
+*.woff
+*.woff2
+
+# 游戏提取文本、本地工作区与密钥
+work/
+disc/
+iso/
+SymphonyRecomp/
+translations/
+.env
+*.env
+*.keystore
+*.jks
+*.pfx
+*.p12
+
+# 缓存与临时文件
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db

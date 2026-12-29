@@ -1,0 +1,250 @@
+{
+  "system": {
+    "discPath": "",
+    "cardA": {
+      "path": "user/carda.sav",
+      "enabled": true
+    },
+    "cardB": {
+      "path": "user/cardb.sav",
+      "enabled": true
+    },
+    "audio": {
+      "master": 0.5,
+      "spu": 1,
+      "xa": 1,
+      "muted": false
+    },
+    "input": {
+      "ports": [
+        {
+          "kind": "digital",
+          "device": "",
+          "keys": {
+            "cross": "Z",
+            "circle": "X",
+            "square": "A",
+            "triangle": "S",
+            "l1": "Q",
+            "r1": "W",
+            "l2": "E",
+            "r2": "R",
+            "l3": "F",
+            "r3": "G",
+            "start": "Enter",
+            "select": "ShiftRight",
+            "up": "Up",
+            "down": "Down",
+            "left": "Left",
+            "right": "Right"
+          },
+          "digital": {
+            "cross": [
+              0
+            ],
+            "circle": [
+              1
+            ],
+            "square": [
+              2
+            ],
+            "triangle": [
+              3
+            ],
+            "l1": [
+              9
+            ],
+            "r1": [
+              10
+            ],
+            "l2": [
+              100
+            ],
+            "r2": [
+              101
+            ],
+            "l3": [
+              7
+            ],
+            "r3": [
+              8
+            ],
+            "start": [
+              6
+            ],
+            "select": [
+              4
+            ],
+            "up": [
+              11,
+              104
+            ],
+            "down": [
+              12,
+              105
+            ],
+            "left": [
+              13,
+              102
+            ],
+            "right": [
+              14,
+              103
+            ],
+            "leftStickX": 0,
+            "leftStickY": 1,
+            "rightStickX": 2,
+            "rightStickY": 3
+          },
+          "analog": {
+            "cross": [
+              0
+            ],
+            "circle": [
+              1
+            ],
+            "square": [
+              2
+            ],
+            "triangle": [
+              3
+            ],
+            "l1": [
+              9
+            ],
+            "r1": [
+              10
+            ],
+            "l2": [
+              100
+            ],
+            "r2": [
+              101
+            ],
+            "l3": [
+              7
+            ],
+            "r3": [
+              8
+            ],
+            "start": [
+              6
+            ],
+            "select": [
+              4
+            ],
+            "up": [
+              11
+            ],
+            "down": [
+              12
+            ],
+            "left": [
+              13
+            ],
+            "right": [
+              14
+            ],
+            "leftStickX": 0,
+            "leftStickY": 1,
+            "rightStickX": 2,
+            "rightStickY": 3
+          }
+        },
+        {
+          "kind": "digital",
+          "device": "",
+          "keys": {
+            "cross": "",
+            "circle": "",
+            "square": "",
+            "triangle": "",
+            "l1": "",
+            "r1": "",
+            "l2": "",
+            "r2": "",
+            "l3": "",
+            "r3": "",
+            "start": "",
+            "select": "",
+            "up": "",
+            "down": "",
+            "left": "",
+            "right": ""
+          },
+          "digital": {
+            "cross": [],
+            "circle": [],
+            "square": [],
+            "triangle": [],
+            "l1": [],
+            "r1": [],
+            "l2": [],
+            "r2": [],
+            "l3": [],
+            "r3": [],
+            "start": [],
+            "select": [],
+            "up": [],
+            "down": [],
+            "left": [],
+            "right": [],
+            "leftStickX": 0,
+            "leftStickY": 1,
+            "rightStickX": 2,
+            "rightStickY": 3
+          },
+          "analog": {
+            "cross": [],
+            "circle": [],
+            "square": [],
+            "triangle": [],
+            "l1": [],
+            "r1": [],
+            "l2": [],
+            "r2": [],
+            "l3": [],
+            "r3": [],
+            "start": [],
+            "select": [],
+            "up": [],
+            "down": [],
+            "left": [],
+            "right": [],
+            "leftStickX": 0,
+            "leftStickY": 1,
+            "rightStickX": 2,
+            "rightStickY": 3
+          }
+        }
+      ]
+    }
+  },
+  "options": {
+    "display.fullscreen": true,
+    "display.true_color": true,
+    "display.vsync": true,
+    "interface.big_picture": true,
+    "interface.big_picture_asked": true,
+    "interface.big_picture_hint_seen": true,
+    "interface.hide_menu_bar": false,
+    "interface.scale": 1.1999998,
+    "mods.shaders.selected": "crt/crt-geom.slangp",
+    "qol.anti_freeze": true,
+    "qol.clear_file": true,
+    "qol.easy_spell_input": true,
+    "qol.fairy_song": true,
+    "qol.infinite_wing_smash": true,
+    "qol.invincibility_frames": true,
+    "qol.skip_prologue": true,
+    "rando.drops": true,
+    "rando.items": true,
+    "rando.relics": true,
+    "rando.remove_death": true,
+    "rando.seed": 0,
+    "rando.skip_prologue": true,
+    "rando.starting_gear": true,
+    "room_extension.mode": "fillBlank",
+    "updates.check_on_startup": false
+  }
+}
